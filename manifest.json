@@ -1,0 +1,52 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "AkhorBodol — অক্ষরবদল"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-akhor-bodol": {
+      "description": "অক্ষরবদল চালু / বন্ধ করুন",
+      "suggested_key": {
+        "default": "Alt+B"
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "all_frames": true,
+      "js": [
+        "transliterate.js",
+        "content.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "BangliSH থেকে Bangla. যেকোনো ওয়েবসাইটে Banglish লিখে স্পেস দিলেই শব্দটা বাংলায় বদলে যায়। কোনো লেখা কোথাও পাঠানো হয় না।",
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "AkhorBodol — অক্ষরবদল",
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "activeTab"
+  ],
+  "short_name": "অক্ষরবদল",
+  "version": "1.1.0"
+}

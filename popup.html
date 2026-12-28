@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <title>AkhorBodol — অক্ষরবদল</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bg-letters" aria-hidden="true"><span style="top:61%;left:40%;font-size:90px;transform:rotate(-14deg)">খ</span><span style="top:24%;left:78%;font-size:78px;transform:rotate(-6deg)">ঝ</span><span style="top:8%;left:12%;font-size:54px;transform:rotate(-13deg)">ত</span><span style="top:9%;left:36%;font-size:88px;transform:rotate(-15deg)">ব</span><span style="top:64%;left:15%;font-size:87px;transform:rotate(-4deg)">ষ</span><span style="top:27%;left:44%;font-size:81px;transform:rotate(-16deg)">উ</span><span style="top:45%;left:13%;font-size:67px;transform:rotate(10deg)">খ</span><span style="top:10%;left:85%;font-size:55px;transform:rotate(0deg)">ঝ</span><span style="top:23%;left:7%;font-size:68px;transform:rotate(-15deg)">ত</span><span style="top:88%;left:3%;font-size:75px;transform:rotate(-10deg)">ব</span><span style="top:64%;left:82%;font-size:51px;transform:rotate(-16deg)">ষ</span><span style="top:89%;left:72%;font-size:53px;transform:rotate(14deg)">উ</span><span style="top:47%;left:75%;font-size:76px;transform:rotate(-12deg)">খ</span><span style="top:82%;left:44%;font-size:67px;transform:rotate(5deg)">ঝ</span><span style="top:44%;left:36%;font-size:76px;transform:rotate(-9deg)">ত</span></div>
+  <header class="head">
+    <div class="head-letters" aria-hidden="true"><span style="top:-34px;left:46%;font-size:84px;transform:rotate(-10deg)">ক</span><span style="top:6px;left:68%;font-size:56px;transform:rotate(12deg)">খ</span><span style="top:-44px;left:84%;font-size:104px;transform:rotate(6deg)">গ</span><span style="top:34px;left:58%;font-size:42px;transform:rotate(-14deg)">অ</span></div>
+    <img class="mark" src="assets/logo.png" alt="" aria-hidden="true">
+    <div class="head-text">
+      <h1>অক্ষরবদল</h1>
+      <p class="bio">BangliSH থেকে Bangla</p>
+    </div>
+    <div class="toggle-box">
+      <label class="switch" title="চালু / বন্ধ">
+        <input type="checkbox" id="enabled" checked>
+        <span class="track"><span class="thumb"></span></span>
+      </label>
+      <span class="toggle-state" id="toggle-state">চালু আছে</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="demo-strip" aria-label="কীভাবে কাজ করে">
+      <div class="demo-words">
+        <span class="demo-from" id="demo-from">ami</span>
+        <svg class="demo-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg>
+        <span class="demo-to" id="demo-to">আমি</span>
+      </div>
+      <p class="demo-caption" id="demo-caption">লিখুন, স্পেস দিন, বাংলা হয়ে যাবে</p>
+      <div class="demo-dots" id="demo-dots" aria-hidden="true"></div>
+    </section>
+
+    <div class="label-row">
+      <label class="field-label" for="input">
+        <span class="step">১</span> এখানে Banglish লিখুন
+      </label>
+      <button type="button" id="clear" class="icon-btn" aria-label="মুছুন" title="মুছুন"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"></path><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path></svg></button>
+    </div>
+    <textarea id="input" rows="2" placeholder="tumi kemon acho?" autofocus></textarea>
+
+    <div class="label-row">
+      <label class="field-label" for="output">
+        <span class="step">২</span> বাংলা তৈরি
+      </label>
+      <span class="output-tools">
+        <span class="word-count" id="word-count"></span>
+        <button type="button" id="copy" class="copy-btn">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          <span id="copy-label">কপি করুন</span>
+        </button>
+      </span>
+    </div>
+    <div class="output-wrap">
+      <textarea id="output" rows="2" readonly placeholder="তুমি কেমন আছো?"></textarea>
+    </div>
+
+    <div class="chips" aria-label="উদাহরণ দিয়ে দেখুন">
+      <span class="chips-label">চেষ্টা:</span>
+      <button type="button" class="chip" data-example="tumi kemon acho?">tumi kemon acho?</button>
+      <button type="button" class="chip" data-example="dhonnobad, abar dekha hobe">dhonnobad</button>
+    </div>
+
+    <div class="options">
+      <label class="option-card">
+        <input type="checkbox" id="danda">
+        <span class="option-text">
+          <strong>দাঁড়ি (।)</strong>
+          <small>বাক্যের শেষে বসবে</small>
+        </span>
+        <span class="option-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"></path></svg>
+        </span>
+      </label>
+      <label class="option-card">
+        <input type="checkbox" id="banglaDigits">
+        <span class="option-text">
+          <strong>বাংলা সংখ্যা</strong>
+          <small>123 হবে ১২৩</small>
+        </span>
+        <span class="option-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"></path></svg>
+        </span>
+      </label>
+    </div>
+
+    <button type="button" id="convert-selection" class="primary">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5a1 1 0 0 1 1-1h2"></path><path d="M17 4h2a1 1 0 0 1 1 1v2"></path><path d="M20 17v2a1 1 0 0 1-1 1h-2"></path><path d="M7 20H5a1 1 0 0 1-1-1v-2"></path><path d="M8 12h8"></path></svg>
+      সিলেক্ট করা লেখা বাংলায় বদলাও
+    </button>
+    <p class="primary-hint">আগে পেজে লেখাটা সিলেক্ট করুন, তারপর এই বোতাম চাপুন</p>
+    <p class="status" id="status" role="status"></p>
+
+    <footer>
+      <span>শর্টকাট: <kbd>Alt</kbd> + <kbd>B</kbd></span>
+      <button type="button" id="open-demo" class="link-btn">পরীক্ষা করে দেখুন</button>
+    </footer>
+    <p class="privacy">
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+      লেখা কোথাও যায় না, সব ব্রাউজারেই হয়।
+    </p>
+  </main>
+
+  <script src="transliterate.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AkhorBodol — অক্ষরবদল | BangliSH থেকে Bangla</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <div class="bg-letters" aria-hidden="true"><span style="top:56%;left:91%;font-size:68px;transform:rotate(16deg)">ঢ</span><span style="top:56%;left:27%;font-size:73px;transform:rotate(-3deg)">প</span><span style="top:58%;left:49%;font-size:88px;transform:rotate(-3deg)">ল</span><span style="top:80%;left:11%;font-size:113px;transform:rotate(2deg)">ই</span><span style="top:54%;left:8%;font-size:76px;transform:rotate(14deg)">ঔ</span><span style="top:81%;left:23%;font-size:123px;transform:rotate(-6deg)">ছ</span><span style="top:3%;left:23%;font-size:107px;transform:rotate(-4deg)">ঢ</span><span style="top:76%;left:47%;font-size:120px;transform:rotate(-14deg)">প</span><span style="top:37%;left:47%;font-size:101px;transform:rotate(5deg)">ল</span><span style="top:11%;left:82%;font-size:135px;transform:rotate(3deg)">ই</span><span style="top:6%;left:70%;font-size:93px;transform:rotate(0deg)">ঔ</span><span style="top:83%;left:62%;font-size:81px;transform:rotate(15deg)">ছ</span><span style="top:32%;left:3%;font-size:78px;transform:rotate(8deg)">ঢ</span><span style="top:37%;left:63%;font-size:73px;transform:rotate(10deg)">প</span><span style="top:27%;left:25%;font-size:94px;transform:rotate(-16deg)">ল</span><span style="top:60%;left:71%;font-size:73px;transform:rotate(12deg)">ই</span><span style="top:80%;left:88%;font-size:114px;transform:rotate(15deg)">ঔ</span><span style="top:1%;left:3%;font-size:125px;transform:rotate(-4deg)">ছ</span><span style="top:6%;left:49%;font-size:103px;transform:rotate(-3deg)">ঢ</span><span style="top:32%;left:82%;font-size:87px;transform:rotate(-1deg)">প</span></div>
+  <header class="head">
+    <div class="head-letters" aria-hidden="true"><span style="top:-34px;left:46%;font-size:84px;transform:rotate(-10deg)">ক</span><span style="top:6px;left:68%;font-size:56px;transform:rotate(12deg)">খ</span><span style="top:-44px;left:84%;font-size:104px;transform:rotate(6deg)">গ</span><span style="top:34px;left:58%;font-size:42px;transform:rotate(-14deg)">অ</span></div>
+    <img class="mark" src="assets/logo.png" alt="" aria-hidden="true">
+    <div class="head-text">
+      <h1>অক্ষরবদল</h1>
+      <p class="bio">BangliSH থেকে Bangla</p>
+      <p class="head-sub">নিচের বাক্সগুলোতে Banglish লিখে স্পেস দিন, নিজেই দেখুন।</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-demo" aria-label="কীভাবে কাজ করে">
+      <div class="hero-words">
+        <span class="hero-from" id="hero-from">ami</span>
+        <svg class="hero-arrow" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg>
+        <span class="hero-to" id="hero-to">আমি</span>
+      </div>
+      <ol class="steps">
+        <li><span class="step">১</span> Banglish লিখুন</li>
+        <li><span class="step">২</span> স্পেস দিন</li>
+        <li><span class="step">৩</span> বাংলা হয়ে যাবে</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>পোস্ট লিখুন</h2>
+      <p class="note">এখানে Banglish লিখুন, স্পেস দিলেই প্রতিটা শব্দ বাংলায় বদলে যাবে।</p>
+      <textarea id="post" rows="4" aria-label="পোস্ট লিখুন" placeholder="ami banglay kotha boli, tumi kemon acho?"></textarea>
+      <div class="row">
+        <button type="button" class="primary" id="copy-post">বাংলা লেখাটা কপি করুন</button>
+        <button type="button" class="ghost" id="clear-post">মুছে ফেলুন</button>
+        <span class="status" id="post-status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>একসাথে অনেক লেখা বদলান</h2>
+      <p class="note">আগে লেখা Banglish এখানে বসালেই পুরোটা বাংলায় বদলে যাবে।</p>
+      <label class="field-label" for="bulk-input">Banglish</label>
+      <textarea id="bulk-input" rows="4" placeholder="amar jonno ekta extension banao, jaar kaaj hobe banglish shob lekha ke banglay likhbe"></textarea>
+      <label class="field-label" for="bulk-output">বাংলা</label>
+      <textarea id="bulk-output" class="bangla-out" rows="4" readonly></textarea>
+      <div class="row">
+        <button type="button" class="primary" id="copy-bulk">কপি করুন</button>
+        <span class="status" id="bulk-status" role="status"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>কোথায় কাজ করবে, কোথায় করবে না</h2>
+      <ul class="rules">
+        <li>Facebook, YouTube, Gmail, Google সার্চ: লেখার সব সাধারণ বাক্সে কাজ করবে।</li>
+        <li>পাসওয়ার্ড, ইমেইল, ওয়েবসাইটের ঠিকানা আর ফোন নম্বরের বাক্সে হাত দেবে না।</li>
+        <li>কোড লেখার জায়গাতেও বদলাবে না, যাতে কোড নষ্ট না হয়।</li>
+        <li>আগে লেখা কিছু বদলাতে চাইলে লেখাটা সিলেক্ট করে ডান ক্লিক করুন, তারপর <strong>বাংলায় বদলাও</strong> চাপুন।</li>
+        <li>চালু বা বন্ধ করতে <kbd>Alt</kbd> + <kbd>B</kbd> চাপুন।</li>
+      </ul>
+      <div class="demo-fields">
+        <label>
+          <span>মন্তব্য লিখুন</span>
+          <input type="text" id="comment" placeholder="dhonnobad, khub bhalo hoyeche">
+        </label>
+        <label>
+          <span>পাসওয়ার্ড (এখানে বদলাবে না)</span>
+          <input type="password" placeholder="password">
+        </label>
+      </div>
+    </section>
+
+    <p class="privacy">লেখা কোথাও যায় না, কোথাও জমাও থাকে না।</p>
+  </main>
+
+  <script src="transliterate.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
