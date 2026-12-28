@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="6" y="6" width="244" height="244" rx="61" fill="#20303c" stroke="#e4573d" stroke-width="12"/>
+  <text x="87" y="185" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="138" font-weight="700" fill="#e4573d" text-anchor="middle">a</text>
+  <text x="154" y="168" font-family="'Noto Serif Bengali', 'Hind Siliguri', serif" font-size="154" font-weight="700" fill="#faf1e3" text-anchor="middle">অ</text>
+</svg>
