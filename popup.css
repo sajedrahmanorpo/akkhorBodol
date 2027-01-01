@@ -483,6 +483,14 @@ kbd {
 
 .privacy svg { flex: none; }
 
+.credit {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
 
 
 .head, main { position: relative; z-index: 1; }

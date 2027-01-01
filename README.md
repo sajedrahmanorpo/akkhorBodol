@@ -84,3 +84,5 @@ node tests/test.js
 ## License
 
 MIT
+
+Made by Sajed Rahman
